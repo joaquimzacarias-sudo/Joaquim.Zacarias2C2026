@@ -1,0 +1,77 @@
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #12141c;
+    color: #eeeeee;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #20283b;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    color: #38bdf8;
+    font-size: 36px;
+}
+
+/* Menu */
+nav {
+    background-color: #293449;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: #38bdf8;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+/* Conteúdo */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+article {
+    background-color: #20283b;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+}
+
+article h2 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+/* Curiosidade */
+aside {
+    background-color: #293449;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+/* Rodapé */
+footer {
+    background-color: #20283b;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    color: #aaaaaa;
+}
